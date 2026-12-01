@@ -39,7 +39,7 @@ var TRACKS = [
 
 var LESSONS = [
   // ── How Games Work ──
-  { slug: 'gta6-swimming-in-air', track: 'games', title: 'GTA 6 swimming in air bug, explained', date: '2026-12-01',
+  { slug: 'gta6-swimming-in-air', track: 'games', video: '0sce59Lzny8', title: 'GTA 6 swimming in air bug, explained', date: '2026-12-01',
     hook: 'The character is not in water. The animation system just thinks it is.',
     tags: ['animation', 'engines'],
     links: [
