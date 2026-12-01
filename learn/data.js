@@ -45,10 +45,7 @@ var LESSONS = [
     links: [
       { title: 'Unreal Engine: Animation Blueprints', url: 'https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-blueprints-in-unreal-engine' },
       { title: 'Unity: Animator Controller', url: 'https://docs.unity3d.com/Manual/class-AnimatorController.html' },
-      { title: 'Godot: AnimationTree', url: 'https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html' },
-      { title: 'GTA 6 bugs and glitches fixed in the November 30 update (Sportskeeda)', url: 'https://tech.sportskeeda.com/gaming-news/all-bugs-glitches-fixed-gta-6-930-087-001-update-november-30-2026-did-rockstar-fix-graphics' },
-      { title: 'GTA 6 glitch reports (UNILAD)', url: 'https://www.unilad.com/technology/gta-6-glitch-reports-767120-20261119' },
-      { title: 'GTA VI launch glitches on PS5 and Xbox Series: five issues Rockstar logged (Shattered)', url: 'https://shattered.io/gta-vi-launch-glitches-ps5-xbox-series-five-issues-rockstar-logged-nov-26/' }
+      { title: 'Godot: AnimationTree', url: 'https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html' }
     ] },
   { slug: 'rdr2-snow', track: 'games', video: 'n3ygUN0IHUQ', title: 'How ground deformation works in games', date: '2026-11-19',
     hook: 'The ground has no idea what is crossing it. Every footprint and tyre track is a picture.',
