@@ -39,6 +39,17 @@ var TRACKS = [
 
 var LESSONS = [
   // ── How Games Work ──
+  { slug: 'mario-mushroom-glitch', track: 'games', video: 'dE12UjgWCNU', title: 'Super Mario Mushroom Glitch Explained!', date: '2026-12-13',
+    hook: 'Mario at the top of the screen catches a mushroom falling off the bottom. The game thinks they are touching.',
+    tags: ['engines'],
+    links: [
+      { title: 'Time Extension: mushroom-saving trick', url: 'https://www.timeextension.com/news/2026/09/be-honest-did-you-know-about-this-mushroom-saving-super-mario-bros-trick' },
+      { title: 'The Mushroom Kingdom: Super Mario Bros. bugs', url: 'https://themushroomkingdom.net/bugs/smb' },
+      { title: 'SMB disassembly gist', url: 'https://gist.github.com/1wErt3r/4048722' },
+      { title: '6502disassembly.com: Super Mario Bros.', url: 'https://6502disassembly.com/nes-smb/' },
+      { title: 'NESdev: PPU rendering', url: 'https://www.nesdev.org/wiki/PPU_rendering' },
+      { title: 'NESdev: CPU ALL', url: 'https://www.nesdev.org/wiki/CPU_ALL' }
+    ] },
   { slug: 'gta6-swimming-in-air', track: 'games', video: '0sce59Lzny8', title: 'GTA 6 swimming in air bug, explained', date: '2026-12-01',
     hook: 'The character is not in water. The animation system just thinks it is.',
     tags: ['animation', 'engines'],
