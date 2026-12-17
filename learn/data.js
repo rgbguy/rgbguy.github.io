@@ -107,6 +107,8 @@ var LESSONS = [
   { slug: 'mocap', track: 'games', video: '8isjlIVUxLM', title: 'Mocap explained', date: '2024-12-04', tags: ['animation'] },
 
   // ── Made with Maths ──
+  { slug: 'donut', track: 'maths', desmos: 'https://www.desmos.com/3d/ph2jzwq8tg', title: 'Donut with maths', date: '2026-12-17',
+    hook: 'A circle swept around a circle makes the donut. One inequality pours the icing.' },
   { slug: 'stingray', track: 'maths', video: 'IAP_ROdsvLI', desmos: 'https://www.desmos.com/3d/g5fj29hqfn', title: 'Stingray with maths', featured: true,
     hook: 'A stingray gliding through water, and every curve of it is an equation.' },
   { slug: 'snake', track: 'maths', video: 'EO43eP9UdbM', desmos: 'https://www.desmos.com/3d/tfr8fhjbdc', title: 'Snake with maths',
